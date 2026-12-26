@@ -107,6 +107,7 @@ td a { color: var(--roxo); text-underline-offset: 4px; }
 .contato { padding: clamp(3rem, 7vw, 5.5rem) 0; }
 .contato p { margin: .8rem 0 1.4rem; font-size: 1.15rem; }
 .email { font: 600 clamp(1rem, 3.3vw, 2rem) var(--titulo); color: var(--roxo); text-underline-offset: 8px; text-decoration-thickness: 3px; overflow-wrap: anywhere; }
+.comunidade { margin-top: 2.5rem; padding-top: 2rem; border-top: 3px solid var(--tinta); }
 
 footer { background: var(--tinta); color: #d9d5e6; padding: 1.8rem 0; }
 footer .dentro { display: flex; flex-wrap: wrap; gap: .6rem 1.8rem; align-items: baseline; }
